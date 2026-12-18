@@ -201,17 +201,6 @@ em { font-style: normal; color: #795221; }
 .hero .cta a:hover { background: #f7d69c; }
 .hero :focus-visible { outline-color: #fff0ce; }
 .hero .cta b { color: #ffe2a5; }
-.hero-picture {
-  display: block;
-  width: min(100%, 680px);
-  height: clamp(230px, 39vh, 360px);
-  margin: 18px auto 19px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 18px;
-  border: 1px solid #b6915a;
-  box-shadow: 0 16px 45px #160c1a66;
-}
 .card-gallery {
   max-width: 800px;
   margin: 30px auto 0;
@@ -232,11 +221,6 @@ em { font-style: normal; color: #795221; }
   .hero .wrap { padding-top: 13px; padding-bottom: 20px; }
   .hero h1 { font-size: clamp(27px, 7.8vw, 43px); margin: 9px auto; }
   .hero .lead { font-size: 13px; }
-  .hero-picture {
-    height: clamp(155px, calc(100svh - 388px), 300px);
-    margin: 12px auto;
-    border-radius: 13px;
-  }
   .card-gallery img { height: auto; }
   .bonuses h3 { font-size: 17px; overflow-wrap: anywhere; }
 }
@@ -339,11 +323,9 @@ em { font-style: normal; color: #795221; }
   .seal strong { font-size: 26px; }
   .guarantee h3 { font-size: 18px; }
   .guarantee p { font-size: 13px; }
-  .hero-picture { height: clamp(120px, calc(100svh - 415px), 290px); }
 }
 @media (min-width: 761px) {
   .hero h1 { max-width: 975px; }
-  .hero-picture { height: clamp(215px, 35vh, 340px); }
 }
 
 /* Pranchas impressas e comparação antes/depois */
@@ -351,7 +333,6 @@ em { font-style: normal; color: #795221; }
 .album figure { flex-basis: clamp(285px, 37%, 405px); background: #fff8e9; border-color: #c7a297; }
 .album figcaption { color: #602a3a; }
 .album img { background: #f5e7c9; }
-.hero-picture { height: clamp(235px, 39vh, 385px); width: min(100%, 765px); }
 .audience { background: #efdfeb; }
 .comparison {
   display: grid;
@@ -377,27 +358,18 @@ em { font-style: normal; color: #795221; }
 .comparison article:first-child li::before { content: '–'; }
 @media (max-width: 760px) {
   .album figure { flex-basis: 91%; }
-  .hero-picture { height: clamp(120px, calc(100svh - 415px), 290px); }
   .comparison { grid-template-columns: 1fr; gap: 10px; }
   .comparison article { padding: 17px; }
 }
-.hero-picture { object-position: center 44%; margin-bottom: 5px; }
 .mockup-caption {
   color: #e9d7e7;
   font-size: 10px;
   font-weight: 500;
   margin: 0 0 9px;
 }
-@media (min-width: 761px) {
-  .hero-picture { height: clamp(225px, 34vh, 355px); object-fit: contain; background: #231329; }
-}
 @media (min-width: 761px) and (max-height: 820px) {
   .hero .wrap { padding-top: 18px; }
-  .hero-picture { margin-top: 12px; }
   .hero h1 { font-size: clamp(33px, 4.2vw, 56px); }
-}
-@media (max-width: 355px) and (max-height: 610px) {
-  .hero-picture { height: clamp(112px, calc(100svh - 433px), 180px); }
 }
 
 /* Galeria sem controles visuais e destaque da oferta completa */
@@ -420,8 +392,8 @@ em { font-style: normal; color: #795221; }
   box-shadow: 0 18px 43px #4d254743;
   overflow: hidden;
 }
-.premium-cover { position: relative; background: #392137; }
-.premium-cover img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: center 42%; }
+.premium-cover { position: relative; padding: 29px 14px 0; }
+.premium-cover img { display: block; width: 100%; height: auto; max-height: 278px; object-fit: contain; margin: 0 auto; }
 .premium-cover .premium-tag {
   position: absolute;
   top: 13px;
@@ -478,7 +450,6 @@ h1, h2, h3, h4, a, button { text-align: center; }
 .hero .cta a { flex: none; width: min(100%, 325px); max-width: none; }
 @media (max-width: 355px) and (max-height: 610px) {
   .hero .wrap { padding-top: 8px; }
-  .hero-picture { height: clamp(100px, calc(100svh - 445px), 165px); margin-top: 9px; }
 }
 
 .access { background: #eee4ef; }
@@ -587,4 +558,19 @@ h1, h2, h3, h4, a, button { text-align: center; }
 }
 @media (max-width: 760px) {
   .practice-group figure { flex-basis: 86cqw; }
+}
+
+.hero-picture {
+  display: block;
+  width: min(100%, 790px);
+  height: clamp(230px, 40vh, 378px);
+  margin: 13px auto 5px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px #180d2066);
+}
+@media (max-width: 760px) {
+  .hero-picture { height: clamp(145px, calc(100svh - 390px), 290px); margin-top: 9px; }
+}
+@media (max-width: 355px) and (max-height: 610px) {
+  .hero-picture { height: clamp(120px, calc(100svh - 420px), 175px); }
 }
